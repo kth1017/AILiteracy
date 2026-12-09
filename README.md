@@ -25,4 +25,6 @@
 - [모델 학습부터 MCP 주문 앱 설계까지의 진행 상황](docs/learning-progress.md)
 - [Spring 주문 앱에서 에이전트와 MCP가 요청을 처리하는 과정](docs/agents-and-mcp-in-practice.md)
 - [LLM의 언어와 멀티모달 입출력, 여섯 AI 개념의 관계와 실무 용례](docs/ai-concepts-in-practice.md)
+- [에이전트의 종류, MCP와 모델 API, Bedrock과 AgentCore에 관한 문답](docs/agents-models-and-bedrock.md)
+- [Spring 주문 앱을 직접 구현한 Java 에이전트로 바꾸는 8단계와 아키텍처](docs/spring-order-agent.md)
 - [직접 체크한 개념과 누적 횟수](개념%20체크리스트.md)
